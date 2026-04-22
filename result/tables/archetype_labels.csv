@@ -1,0 +1,16 @@
+role,archetype_id,archetype_node,archetype_label
+TOP,0,TOP_A0,TOP|high_deaths|high_assists
+TOP,1,TOP_A1,TOP|low_assists|low_kills
+TOP,2,TOP_A2,TOP|high_goldPerMin|high_damageToTurrets
+JUNGLE,0,JUNGLE_A0,JUNGLE|high_csPerMin|high_goldPerMin
+JUNGLE,1,JUNGLE_A1,JUNGLE|low_assists|low_damageToTurrets
+JUNGLE,2,JUNGLE_A2,JUNGLE|high_assists|high_deaths
+MIDDLE,0,MIDDLE_A0,MIDDLE|high_deaths|high_assists
+MIDDLE,1,MIDDLE_A1,MIDDLE|high_goldPerMin|high_damageToTurrets
+MIDDLE,2,MIDDLE_A2,MIDDLE|low_assists|low_kills
+BOTTOM,0,BOTTOM_A0,BOTTOM|high_goldPerMin|high_damageToTurrets
+BOTTOM,1,BOTTOM_A1,BOTTOM|low_assists|low_kills
+BOTTOM,2,BOTTOM_A2,BOTTOM|high_deaths|high_assists
+UTILITY,0,UTILITY_A0,UTILITY|high_damageToTurrets|high_goldPerMin
+UTILITY,1,UTILITY_A1,UTILITY|high_deaths|high_visionScore
+UTILITY,2,UTILITY_A2,UTILITY|low_assists|low_visionScore
